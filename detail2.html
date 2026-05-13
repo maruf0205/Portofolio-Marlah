@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>User Experience Design for Dashboard App</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			background-color: white;
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #f8f9fa;
+			font-family: 'IBM Plex Mono', monospace;
+			font-size: 14px;
+		}
+		.breadcrumb a {
+			color: black;
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+		.project-title {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			font-size: 40pt;
+			transform: translate(-50%, -50%);
+			color: white;
+			text-align: center;
+			text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+		}
+		.image-container {
+			position: relative;
+		}
+		
+		/* Slider Styles */
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(255,255,255,0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		/* Slider Checkbox Hack */
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="../index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li><a href="profil.html">profil</a></li>
+			<li><a href="https://x.com/anzanul" target="_blank">twitter</a></li>
+			<li>linkedin</li>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+		<div class="image-container">
+			<img src="./img/Branding of MAN 2 Kota Palu3.jpg" class="full-width-image" alt="Dashboard App UX Design Project">
+			<!-- <h1 class="project-title">User Experience Design<br>for Dashboard App</h1> -->
+		</div>
+		<div class="breadcrumb">
+			<a href="../index.html">Home</a> / visual identity projects for MAN 2 Kota Palu
+		</div>
+		<section class="project" style="padding-top: 50px;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Project Overview</h2>
+
+						<p>
+							Visual Identity Projects for MAN 2 Kota Palu merupakan kumpulan proyek pengembangan identitas visual yang dirancang untuk mendukung berbagai program, organisasi, komunitas, dan kegiatan internal madrasah. Proyek ini berfokus pada penciptaan logo, simbol representatif, serta elemen branding yang mampu mencerminkan karakter, nilai, dan semangat kolaboratif di lingkungan MAN 2 Kota Palu.
+						</p>
+
+						<p>
+							Setiap desain dikembangkan dengan pendekatan modern, komunikatif, dan profesional agar mampu menghadirkan identitas visual yang konsisten, mudah dikenali, dan relevan dengan perkembangan era digital. Melalui perpaduan kreativitas, estetika visual, dan filosofi edukatif, project ini bertujuan memperkuat citra madrasah sebagai lingkungan yang aktif, inovatif, dan berprestasi.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Research & Discovery</h2>
+
+						<p>
+							Proses eksplorasi visual dilakukan untuk memastikan setiap identitas memiliki karakter yang kuat dan sesuai dengan kebutuhan organisasi maupun program yang diwakili.
+						</p>
+
+						<ul>
+							<li>Observasi karakter dan budaya organisasi di lingkungan MAN 2 Kota Palu</li>
+							<li>Pengumpulan referensi desain logo pendidikan modern dan komunitas kreatif</li>
+							<li>Eksplorasi simbol visual yang merepresentasikan nilai edukasi dan kolaborasi</li>
+							<li>Pengembangan konsep desain berbasis filosofi organisasi masing-masing</li>
+							<li>Penyesuaian visual agar fleksibel digunakan di media digital maupun cetak</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Visual Identity Development</h2>
+
+						<p>
+							Setiap identitas visual dikembangkan dengan pendekatan desain yang modern, sederhana, dan tetap memiliki nilai representatif yang kuat terhadap organisasi maupun program terkait.
+						</p>
+
+						<ul>
+							<li>Perancangan logo dengan karakter unik dan mudah dikenali</li>
+							<li>Penggunaan warna yang mencerminkan semangat, energi, dan profesionalitas</li>
+							<li>Tipografi modern untuk memperkuat tampilan visual yang elegan</li>
+							<li>Pengembangan elemen grafis yang konsisten untuk kebutuhan branding</li>
+							<li>Pembuatan visual identity system untuk penggunaan media promosi</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Key Outcomes</h2>
+
+						<p>
+							Hasil pengembangan visual identity memberikan dampak positif terhadap citra organisasi dan program di lingkungan MAN 2 Kota Palu.
+						</p>
+
+						<ul>
+							<li>Meningkatkan profesionalitas tampilan organisasi dan komunitas</li>
+							<li>Menciptakan identitas visual yang lebih konsisten dan modern</li>
+							<li>Mempermudah pengenalan program melalui visual branding yang kuat</li>
+							<li>Meningkatkan daya tarik visual pada media promosi digital</li>
+							<li>Mendukung citra MAN 2 Kota Palu sebagai madrasah kreatif dan inovatif</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- <section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Project Gallery</h2>
+
+						<div class="project-slider">
+							<input type="radio" name="slider" id="slide1" class="slider-toggle" checked>
+							<input type="radio" name="slider" id="slide2" class="slider-toggle">
+							<input type="radio" name="slider" id="slide3" class="slider-toggle">
+
+							<div class="slider-container">
+								<div class="slider-slide">
+									<img src="./img/man2project1.jpg" alt="MAN 2 Visual Identity">
+								</div>
+
+								<div class="slider-slide">
+									<img src="./img/man2project2.jpg" alt="MAN 2 Logo Collection">
+								</div>
+
+								<div class="slider-slide">
+									<img src="./img/man2project3.jpg" alt="MAN 2 Branding Project">
+								</div>
+							</div>
+
+							<div class="slider-controls">
+								<label for="slide1" class="slider-dot"></label>
+								<label for="slide2" class="slider-dot"></label>
+								<label for="slide3" class="slider-dot"></label>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section> -->
+	</div>
+
+	<footer id="contact">
+		<h2>Interested in<br>
+			learning more?<br><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="9afbf4fef3fbf4e0fbf4eff6dafdf7fbf3f6b4f9f5f7">[email&#160;protected]</a></h2>
+			<p>designed & developed by Andi Zikra 2024</p>
+		</footer>
+	<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9fa97f2aa84ef91a',t:'MTc3ODU4OTY3Nw=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"0979519352d845179b7d0b6ab2feaaab","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+	</html>

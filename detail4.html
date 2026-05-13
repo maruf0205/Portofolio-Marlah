@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Branding Strategy for Female Cosmetics</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			background-color: white;
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #f8f9fa;
+			font-family: 'IBM Plex Mono', monospace;
+			font-size: 14px;
+		}
+		.breadcrumb a {
+			color: black;
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+		.project-title {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			font-size: 50pt;
+			transform: translate(-50%, -50%);
+			color: white;
+			text-align: center;
+			text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+		}
+		.image-container {
+			position: relative;
+		}
+		
+		/* Slider Styles */
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(255,255,255,0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		/* Slider Checkbox Hack */
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="../index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li><a href="profil.html">profil</a></li>
+			<li><a href="https://x.com/anzanul" target="_blank">twitter</a></li>
+			<li>linkedin</li>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+		<div class="image-container">
+			<img src="./img/KLIEN.jpg" class="full-width-image" alt="Cosmetics Branding Project">
+			<!-- <h1 class="project-title">Branding Strategy<br>for Female Cosmetics</h1> -->
+		</div>
+		<div class="breadcrumb">
+			<a href="../index.html">Home</a> / selected clients
+		</div>
+		<section class="project" style="padding-top: 50px;">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm">
+                        <h2>Project Overview</h2>
+
+                        <p>
+                            Selected Clients merupakan kumpulan kolaborasi kreatif bersama berbagai brand, organisasi, komunitas, institusi pendidikan, dan project independen yang telah mempercayakan kebutuhan visual mereka kepada Marlah by Ropp. Setiap kerja sama dikembangkan dengan pendekatan profesional dan strategis untuk menciptakan identitas visual yang relevan, modern, dan memiliki karakter yang kuat.
+                        </p>
+
+                        <p>
+                            Melalui berbagai pengalaman project dari beragam bidang, Marlah by Ropp menghadirkan solusi desain yang tidak hanya fokus pada estetika visual, tetapi juga pada bagaimana sebuah brand dapat membangun komunikasi yang efektif dengan audiensnya. Setiap project menjadi bagian dari perjalanan kreatif yang mengedepankan kualitas, konsistensi, dan detail visual yang berkelas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="project blue">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm">
+                        <h2>Research & Collaboration</h2>
+
+                        <p>
+                            Setiap project klien diawali dengan proses eksplorasi dan komunikasi mendalam untuk memahami kebutuhan visual serta karakter brand yang ingin dibangun.
+                        </p>
+
+                        <ul>
+                            <li>Diskusi konsep visual sesuai kebutuhan dan target audiens klien</li>
+                            <li>Analisis identitas brand dan gaya komunikasi visual</li>
+                            <li>Eksplorasi referensi desain yang relevan dengan industri terkait</li>
+                            <li>Pengembangan moodboard dan arah visual branding</li>
+                            <li>Penyesuaian desain untuk berbagai kebutuhan media promosi digital maupun cetak</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="project">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm">
+                        <h2>Creative Development</h2>
+
+                        <p>
+                            Setiap karya visual dikembangkan dengan fokus pada kualitas estetika, konsistensi branding, dan pengalaman visual yang profesional.
+                        </p>
+
+                        <ul>
+                            <li>Pengembangan identitas visual yang modern dan mudah dikenali</li>
+                            <li>Perancangan logo dan elemen branding dengan karakter kuat</li>
+                            <li>Penerapan desain minimalis dengan pendekatan elegan dan clean</li>
+                            <li>Penggunaan tipografi dan warna yang sesuai dengan identitas brand</li>
+                            <li>Optimalisasi desain untuk kebutuhan sosial media, event, dan publikasi</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="project blue">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm">
+                        <h2>Key Outcomes</h2>
+
+                        <p>
+                            Berbagai kolaborasi bersama klien menghasilkan dampak positif terhadap kualitas branding dan citra visual project yang dikembangkan.
+                        </p>
+
+                        <ul>
+                            <li>Meningkatkan profesionalitas tampilan brand dan organisasi</li>
+                            <li>Membantu menciptakan identitas visual yang lebih konsisten</li>
+                            <li>Memperkuat daya tarik visual pada media promosi digital</li>
+                            <li>Meningkatkan engagement visual melalui desain yang komunikatif</li>
+                            <li>Membangun hubungan kerja sama kreatif yang berkelanjutan dengan klien</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+		<!-- <section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Project Gallery</h2>
+
+						<div class="project-slider">
+							<input type="radio" name="slider" id="slide1" class="slider-toggle" checked>
+							<input type="radio" name="slider" id="slide2" class="slider-toggle">
+							<input type="radio" name="slider" id="slide3" class="slider-toggle">
+
+							<div class="slider-container">
+								<div class="slider-slide">
+									<img src="./img/eventlogo1.jpg" alt="Event Logo Project">
+								</div>
+
+								<div class="slider-slide">
+									<img src="./img/eventlogo2.jpg" alt="Competition Logo Design">
+								</div>
+
+								<div class="slider-slide">
+									<img src="./img/eventlogo3.jpg" alt="Event Branding Identity">
+								</div>
+							</div>
+
+							<div class="slider-controls">
+								<label for="slide1" class="slider-dot"></label>
+								<label for="slide2" class="slider-dot"></label>
+								<label for="slide3" class="slider-dot"></label>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section> -->
+	</div>
+
+	<footer id="contact">
+		<h2>Interested in<br>
+			learning more?<br><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="b2d3dcd6dbd3dcc8d3dcc7def2d5dfd3dbde9cd1dddf">[email&#160;protected]</a></h2>
+			<p>designed & developed by Andi Zikra 2024</p>
+		</footer>
+	<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"0979519352d845179b7d0b6ab2feaaab","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+	</html>

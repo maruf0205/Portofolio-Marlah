@@ -1,0 +1,194 @@
+body{
+	font-family: 'Manrope', sans-serif;
+	background-color: #EAF2F4;
+	color: #111111;
+}
+
+body, ul{
+	margin: 0;
+	padding:0;
+}
+
+h1,h2, .skill-list {
+	font-family: 'Bodoni Moda', serif;
+	color: #111111;
+}
+
+img{
+	max-width: 100%;
+}
+
+/* NAVBAR */
+nav{
+	background-color: rgba(234, 242, 244, 0.92);
+	backdrop-filter: blur(10px);
+	position: fixed;
+	z-index: 1;
+	width: 100%;
+	border-bottom: 1px solid rgba(14, 142, 160, 0.1);
+}
+
+header{
+	top:70px;
+	position: relative;
+	margin-bottom: 220px;
+	background-image: url('../img/background.png');
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position-y: -140px; 
+}
+
+nav ul li{
+	display: inline-block;
+	margin: 0 15px;
+	padding:0;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+	font-size: 14px;
+}
+
+nav ul{
+	margin: 0 auto;
+	text-align: center;
+	padding: 30px;
+}
+
+h1{
+	font-size: 100px;
+	line-height: 130%;
+	letter-spacing: -3px;
+}
+
+h2{
+	font-size: 30px;
+	line-height: 130%;
+	letter-spacing: -1px;
+}
+
+h1, h2{
+	font-weight: normal;
+}
+
+p{
+	line-height: 180%;
+	color: #2B2B2B;
+}
+
+ul li{
+	list-style: none;
+	margin: 10px 0;
+	color: #2B2B2B;
+}
+
+/* BUTTON */
+.button{
+	border: 1px solid #0E8EA0;
+	font-size: 15px;
+	border-radius: 999px;
+	text-decoration: none;
+	color: #0E8EA0;
+	padding: 12px 24px;
+	margin-top:40px;
+	display: inline-block;
+	transition: all 0.4s ease-in-out;
+	background: transparent;
+}
+
+.button:hover{
+	background: linear-gradient(
+		135deg,
+		#0E8EA0,
+		#12A3B4
+	);
+	color: white;
+	transform: translateY(-2px);
+	box-shadow: 0 10px 25px rgba(14, 142, 160, 0.25);
+}
+
+figcaption{
+	font-size: 10px;
+	margin-top: 10px;
+	color: #6B7280;
+}
+
+.intro-img{
+	box-shadow: 1px 2px 30px rgba(0,0,0,0.15);
+	margin-top: 30px;
+	border-radius: 8px;
+}
+
+.skill-list {
+	text-align: center;
+	font-size: 50px;
+	line-height: 150%;
+	margin-bottom:130px;
+	color: #0E8EA0;
+}
+
+.project{
+	margin: 30px 0; 
+	padding: 50px;
+}
+
+/* SECTION ALTERNATE */
+.blue{
+	background: linear-gradient(
+		135deg,
+		#DBEBF4 0%,
+		#EAF2F4 100%
+	);
+	border-radius: 10px;
+}
+
+.project .button{
+	margin-top: 10px;
+}
+
+footer{
+	text-align: center;
+	margin:100px;
+}
+
+footer h2{
+	font-size: 50px;
+	margin-bottom:100px;
+}
+
+.right-alignment{
+	text-align: right;
+}
+
+li.empty{
+	width: 90px;
+	border-top: 1px solid #0E8EA0;
+	top:-5px;
+	position: relative; 
+}
+
+/* NAV LINK */
+nav li a{
+	text-decoration: none;
+	color: #111111;
+	transition: all 0.3s ease;
+	position: relative;
+}
+
+nav li a:hover{
+	color: #0E8EA0;
+}
+
+/* UNDERLINE EFFECT */
+nav li a::after{
+	content: '';
+	position: absolute;
+	left: 0;
+	bottom: -5px;
+	width: 0%;
+	height: 1px;
+	background: #0E8EA0;
+	transition: 0.3s ease;
+}
+
+nav li a:hover::after{
+	width: 100%;
+}

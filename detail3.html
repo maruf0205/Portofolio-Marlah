@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Branding Strategy for Female Cosmetics</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			background-color: white;
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #f8f9fa;
+			font-family: 'IBM Plex Mono', monospace;
+			font-size: 14px;
+		}
+		.breadcrumb a {
+			color: black;
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+		.project-title {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			font-size: 50pt;
+			transform: translate(-50%, -50%);
+			color: white;
+			text-align: center;
+			text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+		}
+		.image-container {
+			position: relative;
+		}
+		
+		/* Slider Styles */
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(255,255,255,0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		/* Slider Checkbox Hack */
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="../index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li><a href="profil.html">profil</a></li>
+			<li><a href="https://x.com/anzanul" target="_blank">twitter</a></li>
+			<li>linkedin</li>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+		<div class="image-container">
+			<img src="./img/LOGO EVENT.jpg" class="full-width-image" alt="Cosmetics Branding Project">
+			<!-- <h1 class="project-title">Branding Strategy<br>for Female Cosmetics</h1> -->
+		</div>
+		<div class="breadcrumb">
+			<a href="../index.html">Home</a> / event logo projects
+		</div>
+		<section class="project" style="padding-top: 50px;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Project Overview</h2>
+
+						<p>
+							Event Logo Projects merupakan kumpulan proyek desain logo yang dibuat untuk berbagai kegiatan, program, kompetisi, dan event organisasi dengan pendekatan visual yang modern, komunikatif, dan berkarakter. Setiap logo dirancang untuk merepresentasikan identitas acara secara unik melalui elemen visual yang relevan dengan tema, konsep, serta nilai yang diangkat dalam kegiatan tersebut.
+						</p>
+
+						<p>
+							Dengan memadukan kreativitas, estetika desain, dan storytelling visual, project ini menghadirkan identitas event yang tidak hanya menarik secara tampilan, tetapi juga mampu memperkuat citra acara dan meningkatkan daya ingat audiens terhadap event. Setiap desain dikembangkan secara detail agar fleksibel digunakan pada berbagai media publikasi digital maupun cetak.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Research & Discovery</h2>
+
+						<p>
+							Proses pengembangan logo dilakukan melalui eksplorasi konsep visual yang disesuaikan dengan karakter masing-masing event dan target audiens.
+						</p>
+
+						<ul>
+							<li>Analisis tema dan identitas utama setiap kegiatan atau program</li>
+							<li>Eksplorasi simbol visual yang relevan dengan konsep acara</li>
+							<li>Riset referensi desain event branding modern dan kompetitif</li>
+							<li>Eksperimen tipografi dan komposisi visual yang komunikatif</li>
+							<li>Penyesuaian desain agar optimal digunakan pada media digital dan merchandise</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Logo Identity Development</h2>
+
+						<p>
+							Setiap identitas logo dikembangkan dengan fokus pada kekuatan visual, fleksibilitas penggunaan, dan kemampuan menyampaikan karakter event secara efektif.
+						</p>
+
+						<ul>
+							<li>Perancangan logo dengan karakter visual yang unik dan memorable</li>
+							<li>Penggunaan warna yang mendukung suasana dan energi acara</li>
+							<li>Tipografi modern untuk memperkuat identitas visual event</li>
+							<li>Pengembangan bentuk simbolik yang mudah dikenali oleh audiens</li>
+							<li>Pembuatan desain yang responsif untuk kebutuhan media promosi</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Key Outcomes</h2>
+
+						<p>
+							Pengembangan visual identity untuk event memberikan dampak positif terhadap kualitas branding dan publikasi kegiatan.
+						</p>
+
+						<ul>
+							<li>Meningkatkan profesionalitas tampilan event dan program</li>
+							<li>Menciptakan identitas visual yang lebih kuat dan mudah dikenali</li>
+							<li>Membantu memperkuat branding acara di media publikasi</li>
+							<li>Meningkatkan daya tarik visual untuk promosi digital</li>
+							<li>Mendukung pengalaman visual yang lebih konsisten bagi peserta dan audiens</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- <section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Project Gallery</h2>
+
+						<div class="project-slider">
+							<input type="radio" name="slider" id="slide1" class="slider-toggle" checked>
+							<input type="radio" name="slider" id="slide2" class="slider-toggle">
+							<input type="radio" name="slider" id="slide3" class="slider-toggle">
+
+							<div class="slider-container">
+								<div class="slider-slide">
+									<img src="./img/eventlogo1.jpg" alt="Event Logo Project">
+								</div>
+
+								<div class="slider-slide">
+									<img src="./img/eventlogo2.jpg" alt="Competition Logo Design">
+								</div>
+
+								<div class="slider-slide">
+									<img src="./img/eventlogo3.jpg" alt="Event Branding Identity">
+								</div>
+							</div>
+
+							<div class="slider-controls">
+								<label for="slide1" class="slider-dot"></label>
+								<label for="slide2" class="slider-dot"></label>
+								<label for="slide3" class="slider-dot"></label>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section> -->
+	</div>
+
+	<footer id="contact">
+		<h2>Interested in<br>
+			learning more?<br><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="b2d3dcd6dbd3dcc8d3dcc7def2d5dfd3dbde9cd1dddf">[email&#160;protected]</a></h2>
+			<p>designed & developed by Andi Zikra 2024</p>
+		</footer>
+	<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"0979519352d845179b7d0b6ab2feaaab","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+	</html>
